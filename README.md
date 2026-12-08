@@ -5,6 +5,8 @@
 
 Documentation Fairy is an AI skill that uses Git changes to help keep project documentation accurate. This repository includes the skill, its diff indexer, and a small sample project you can use to try the workflow.
 
+![Before and after: a code change leaves documentation stale until Documentation Fairy indexes the Git diff and updates the relevant guide with an audit note.](docs/assets/documentation-fairy-before-after.png)
+
 ## What you need
 
 - Git

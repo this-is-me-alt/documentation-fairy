@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1602" height="1068" viewBox="0 0 1602 1068" role="img" aria-labelledby="title description">
+  <title id="title">Documentation Fairy: before and after</title>
+  <desc id="description">A whimsical before-and-after illustration. Code changes leave the guide behind; then the Git diff is indexed, Documentation Fairy updates the matching guide, and an audit note records the sync.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#f0edff"/>
+    </linearGradient>
+    <linearGradient id="fairy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff91c8"/>
+      <stop offset=".48" stop-color="#a77aff"/>
+      <stop offset="1" stop-color="#6653d9"/>
+    </linearGradient>
+    <linearGradient id="stardust" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f7a166"/>
+      <stop offset=".5" stop-color="#a17af5"/>
+      <stop offset="1" stop-color="#69c9a7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#18243b" flood-opacity=".08"/>
+    </filter>
+    <style>
+      text { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .eyebrow { font-size: 15px; font-weight: 750; letter-spacing: 2px; }
+      .panel-title { font-size: 25px; font-weight: 750; fill: #172033; }
+      .body { font-size: 16px; fill: #536176; }
+      .small { font-size: 13px; fill: #718096; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+    </style>
+  </defs>
+
+  <rect width="1602" height="1068" fill="url(#background)"/>
+  <g transform="translate(0 84)">
+  <circle cx="1460" cy="90" r="190" fill="#e6d9ff" opacity=".52"/>
+  <circle cx="80" cy="850" r="210" fill="#d9f4e7" opacity=".55"/>
+  <path d="M75 186c34-28 68-28 102 0m-85-17c24-19 48-19 72 0" fill="none" stroke="#e9c7a6" stroke-width="2" opacity=".55"/>
+  <path d="M1420 790c26-25 52-25 78 0m-59-16c18-17 36-17 54 0" fill="none" stroke="#cdbbf5" stroke-width="2" opacity=".6"/>
+  <g fill="#b69aff" opacity=".8">
+    <path d="m260 205 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="m1325 205 3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    <circle cx="1360" cy="184" r="3"/>
+    <circle cx="226" cy="178" r="3"/>
+  </g>
+
+  <text x="800" y="86" text-anchor="middle" font-size="16" font-weight="750" letter-spacing="3" fill="#7655c8">THE DOCUMENTATION FAIRY WORKFLOW</text>
+  <text x="800" y="139" text-anchor="middle" font-size="38" font-weight="800" fill="#29213d">A little magic keeps docs in sync.</text>
+  <text x="800" y="174" text-anchor="middle" font-size="17" fill="#6a617a">From a code change to clear, traceable documentation</text>
+
+  <rect x="76" y="224" width="650" height="580" rx="24" fill="#fffdf9" filter="url(#shadow)"/>
+  <rect x="874" y="224" width="650" height="580" rx="24" fill="#fcfffd" filter="url(#shadow)"/>
+
+  <rect x="108" y="255" width="108" height="30" rx="15" fill="#fff1e9"/>
+  <circle cx="126" cy="270" r="5" fill="#f97342"/>
+  <text x="140" y="275" class="eyebrow" fill="#d95a2e">BEFORE</text>
+  <text x="108" y="326" class="panel-title">Change happens. Docs lag behind.</text>
+  <text x="108" y="357" class="body">The feature changed, but the guide still describes yesterday.</text>
+
+  <rect x="108" y="390" width="584" height="150" rx="14" fill="#172033"/>
+  <rect x="108" y="390" width="584" height="36" rx="14" fill="#202c43"/>
+  <circle cx="129" cy="408" r="5" fill="#f87171"/>
+  <circle cx="147" cy="408" r="5" fill="#fbbf24"/>
+  <circle cx="165" cy="408" r="5" fill="#34d399"/>
+  <text x="190" y="413" class="mono" fill="#a9b5c8">tasks.py · changed</text>
+  <text x="132" y="462" class="mono" fill="#9aa9bd">def list_tasks():</text>
+  <text x="132" y="489" class="mono" fill="#fca5a5">-    return all_tasks()</text>
+  <text x="132" y="516" class="mono" fill="#86efac">+    return filter_tasks(completed=completed)</text>
+
+  <path d="M400 559v39" stroke="#e7a05f" stroke-width="3" stroke-dasharray="6 7"/>
+  <path d="m391 590 9 10 9-10" fill="none" stroke="#e7a05f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="108" y="610" width="584" height="146" rx="14" fill="#f8fafc" stroke="#e6ebf2"/>
+  <path d="M137 641h24l10 10v31h-34z" fill="#fff" stroke="#aab5c5" stroke-width="2"/>
+  <path d="M161 641v11h10" fill="none" stroke="#aab5c5" stroke-width="2"/>
+  <text x="187" y="651" class="mono" fill="#78869a">docs/tasks.md</text>
+  <text x="137" y="701" font-size="16" fill="#778398">“list_tasks() returns every task.”</text>
+  <rect x="535" y="674" width="130" height="34" rx="17" fill="#fff1e9"/>
+  <circle cx="554" cy="691" r="5" fill="#f97342"/>
+  <text x="568" y="696" font-size="12" font-weight="700" fill="#cc542e">OUT OF DATE</text>
+  <text x="137" y="733" class="small">No link between the code change and its docs.</text>
+
+  <path d="M739 493c23-25 41-25 61 0s38 25 61 0" fill="none" stroke="url(#stardust)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+  <circle cx="800" cy="520" r="43" fill="#fff" stroke="#e7dcff" stroke-width="2" filter="url(#shadow)"/>
+  <path d="M779 515c-20-20-27-4-17 8 7 8 15 9 23 5m36-13c20-20 27-4 17 8-7 8-15 9-23 5" fill="#dff8ef" stroke="#86cfb6" stroke-width="2"/>
+  <path d="M792 533c2-13 9-21 8-29 12 9 19 24 11 37-6 10-21 10-27 2-4-6-2-13 4-19z" fill="url(#fairy)"/>
+  <circle cx="800" cy="498" r="8" fill="#ffd7b8"/>
+  <path d="M792 498c1-10 15-13 19-3-7-3-11-3-19 3z" fill="#503b63"/>
+  <path d="m818 511 16-17" stroke="#7256bd" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m837 490 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#ffc65c"/>
+  <path d="m772 485 2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#f4b65d"/>
+  <circle cx="829" cy="538" r="2.5" fill="#b494fa"/>
+  <circle cx="773" cy="539" r="2" fill="#f2a766"/>
+
+  <rect x="906" y="255" width="92" height="30" rx="15" fill="#e6f8f1"/>
+  <circle cx="924" cy="270" r="5" fill="#10a777"/>
+  <text x="938" y="275" class="eyebrow" fill="#087e5d">AFTER</text>
+  <text x="906" y="326" class="panel-title">The right doc reflects the change.</text>
+  <text x="906" y="357" class="body">A focused update, grounded in the actual Git diff.</text>
+
+  <rect x="906" y="390" width="584" height="94" rx="14" fill="#f4f1ff" stroke="#e4defe"/>
+  <circle cx="946" cy="437" r="23" fill="url(#fairy)"/>
+  <path d="M946 421l4 11 11 5-11 4-4 11-4-11-11-4 11-5z" fill="#fff"/>
+  <text x="985" y="424" font-size="12" font-weight="750" letter-spacing="1" fill="#7162d6">CHANGE-AWARE DOCUMENTATION</text>
+  <text x="985" y="451" font-size="15" font-weight="650" fill="#302b58">Git diff → indexer → Documentation Fairy</text>
+  <text x="985" y="470" class="small">The indexer records context; the AI skill edits docs.</text>
+
+  <path d="M1198 489v27" stroke="#6b5ce7" stroke-width="3"/>
+  <path d="m1189 508 9 10 9-10" fill="none" stroke="#6b5ce7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="906" y="531" width="584" height="225" rx="14" fill="#f8fafc" stroke="#dcebe5"/>
+  <path d="M935 557h24l10 10v31h-34z" fill="#fff" stroke="#89a99c" stroke-width="2"/>
+  <path d="M959 557v11h10" fill="none" stroke="#89a99c" stroke-width="2"/>
+  <text x="985" y="567" class="mono" fill="#506578">docs/tasks.md</text>
+  <rect x="935" y="613" width="516" height="42" rx="8" fill="#e8f7f0"/>
+  <text x="950" y="639" font-size="15" fill="#28664f">“Use completed=True or False to filter tasks.”</text>
+  <rect x="935" y="671" width="516" height="57" rx="8" fill="#fff"/>
+  <rect x="935" y="671" width="4" height="57" rx="2" fill="#6957df"/>
+  <text x="953" y="694" font-size="12" font-weight="750" fill="#6455c9">DOCUMENTATION AUDIT</text>
+  <text x="953" y="715" font-size="13" fill="#68768b">Synced · branch · commit link</text>
+  <circle cx="1428" cy="699" r="12" fill="#dff6ec"/>
+  <path d="m1422 699 4 4 8-9" fill="none" stroke="#0c9b6c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="560" y="832" width="480" height="38" rx="19" fill="#34284e"/>
+  <text x="800" y="857" text-anchor="middle" font-size="14" font-weight="650" fill="#fff">You review the changes. The skill never commits for you.</text>
+
+  </g>
+</svg>
